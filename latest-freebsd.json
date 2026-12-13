@@ -1,10 +1,10 @@
 {
-  "version": "3.4.0",
-  "notes": "### Nouveautés\n- Laurzya Remote existe maintenant pour FreeBSD 15.1 (paquet .pkg), avec le moteur FreeRDP 3.\n- Aucun changement sous Debian.",
-  "notes_en": "### What’s new\n- Laurzya Remote is now available for FreeBSD 15.1 (.pkg package), with the FreeRDP 3 engine.\n- No change on Debian.",
-  "notes_es": "### Novedades\n- Laurzya Remote ya está disponible para FreeBSD 15.1 (paquete .pkg), con el motor FreeRDP 3.\n- Ningún cambio en Debian.",
+  "version": "3.4.1",
+  "notes": "### Sécurité\n- L’identité (le certificat) de chaque PC est mémorisée à la première connexion, après ta confirmation. Si elle change ensuite, la connexion est bloquée et Laurzya Remote t’explique pourquoi.\n- Mises à jour plus sûres : le paquet est téléchargé dans un dossier privé, puis effacé après l’installation.",
+  "notes_en": "### Security\n- Each PC’s identity (its certificate) is remembered on the first connection, after you confirm. If it changes later, the connection is blocked and Laurzya Remote explains why.\n- Safer updates: the package is downloaded into a private folder, then deleted after installation.",
+  "notes_es": "### Seguridad\n- La identidad (el certificado) de cada PC se guarda en la primera conexión, tras tu confirmación. Si cambia después, la conexión se bloquea y Laurzya Remote te explica por qué.\n- Actualizaciones más seguras: el paquete se descarga en una carpeta privada y se borra tras la instalación.",
   "pkg": {
-    "file": "3.4.0/laurzya-remote-3.4.0-freebsd-amd64.pkg",
-    "sha256": "ec938599b06799b81ebaf00a8f40eaeec1675c39e8f3ff29519888ad0fcb1447"
+    "file": "3.4.1/laurzya-remote-3.4.1-freebsd-amd64.pkg",
+    "sha256": "198ec10cf40bb200cd516b6be6e974732f7033d4deef2943e68977e0004735cf"
   }
 }
