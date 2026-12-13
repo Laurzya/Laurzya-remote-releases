@@ -1,11 +1,11 @@
 {
-  "version": "3.3.0",
-  "notes": "### Nouveautés\n- Les trois petits points ⋯ sont maintenant sur toutes les cartes, appareils Tailscale compris : Se connecter, Modifier, Dupliquer, Supprimer.\n- Supprimer un appareil Tailscale le retire seulement de la liste de Laurzya Remote ; le lien « Rétablir les appareils supprimés » les ramène.",
-  "notes_en": "### What’s new\n- The ⋯ menu is now on every card, Tailscale devices included: Connect, Edit, Duplicate, Delete.\n- Deleting a Tailscale device only hides it from Laurzya Remote's list; the “Restore deleted devices” link brings them back.",
-  "notes_es": "### Novedades\n- El menú ⋯ está ahora en todas las tarjetas, incluidos los dispositivos Tailscale: Conectar, Editar, Duplicar, Eliminar.\n- Eliminar un dispositivo Tailscale solo lo oculta de la lista de Laurzya Remote; el enlace «Restablecer dispositivos eliminados» los recupera.",
+  "version": "3.4.0",
+  "notes": "### Nouveautés\n- Laurzya Remote existe maintenant pour FreeBSD 15.1 (paquet .pkg), avec le moteur FreeRDP 3.\n- Aucun changement sous Debian.",
+  "notes_en": "### What’s new\n- Laurzya Remote is now available for FreeBSD 15.1 (.pkg package), with the FreeRDP 3 engine.\n- No change on Debian.",
+  "notes_es": "### Novedades\n- Laurzya Remote ya está disponible para FreeBSD 15.1 (paquete .pkg), con el motor FreeRDP 3.\n- Ningún cambio en Debian.",
   "deb": {
-    "file": "3.3.0/laurzya-remote_3.3.0_amd64.deb",
-    "sha256": "cde4f67ca2096d9477441d6e307c06a1a310d0d2325e0161833baa4932475cef"
+    "file": "3.4.0/laurzya-remote_3.4.0_amd64.deb",
+    "sha256": "9df79739f83d916a6db692a2dfef3cd3200cda7a7c5804d37f325cd73e92448d"
   },
   "exe": {
     "file": "3.3.0/laurzya-remote_3.3.0_x64-setup.exe",
