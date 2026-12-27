@@ -1,0 +1,14 @@
+{
+  "version": "3.5.0",
+  "notes": "### Nouveau\n- Les cartes « Mes PC » montrent si chaque PC est **en ligne** ou **hors ligne** (pastille verte ou grise). Tailscale donne l’état de ses PC ; pour les autres, Laurzya Remote vérifie que le Bureau à distance répond. Mis à jour toutes les minutes.",
+  "notes_en": "### New\n- “My PCs” cards now show whether each PC is **online** or **offline** (green or grey dot). Tailscale gives the state of its PCs; for the others, Laurzya Remote checks that Remote Desktop answers. Refreshed every minute.",
+  "notes_es": "### Novedad\n- Las tarjetas «Mis PC» muestran si cada PC está **en línea** o **sin conexión** (punto verde o gris). Tailscale da el estado de sus PC; para los demás, Laurzya Remote comprueba que el Escritorio remoto responde. Se actualiza cada minuto.",
+  "deb": {
+    "file": "3.5.0/laurzya-remote_3.5.0_amd64.deb",
+    "sha256": "1b60084d7b1fc064fc5bf6e49efbe12bdb82669ffee254b041df691d1cc1a8c1"
+  },
+  "rpm": {
+    "file": "3.5.0/laurzya-remote-3.5.0-1.x86_64.rpm",
+    "sha256": "acdcf69f6a48c70daee9e175ad4b16b1afe04865198545301a72559ef9617f0d"
+  }
+}
