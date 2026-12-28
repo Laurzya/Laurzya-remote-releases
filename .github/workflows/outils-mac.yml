@@ -1,0 +1,31 @@
+name: FreeRDP pour Mac
+# Seulement des logiciels libres, compilés depuis leurs sources officielles. Le code de Laurzya Remote n'est pas ici.
+on:
+  push:
+    branches: [ "claude/project-thread-r04o9n" ]
+    paths: [ "outils-mac/**", ".github/workflows/outils-mac.yml" ]
+permissions: { contents: write }
+jobs:
+  construire:
+    runs-on: macos-15
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - run: brew install ninja pkgconf 2>&1 | tail -2
+      - run: bash outils-mac/construire.sh "$RUNNER_TEMP/w"
+      - run: bash outils-mac/essai.sh "$RUNNER_TEMP/w/out" 2>&1 | tee essai-arm.txt
+      - uses: actions/upload-artifact@v4
+        with: { name: outils, path: "${{ runner.temp }}/w/freerdp-mac.tar.xz" }
+      - env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          gh release delete outils-mac --yes --cleanup-tag || true
+          gh release create outils-mac --target "$GITHUB_SHA" --prerelease --title "FreeRDP pour Mac" --notes "Logiciels libres utilisés par Laurzya Remote sur Mac, compilés par outils-mac/construire.sh." "$RUNNER_TEMP/w/freerdp-mac.tar.xz" essai-arm.txt
+  intel:
+    needs: construire
+    runs-on: macos-15-intel
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { name: outils }
+      - run: mkdir o && tar xJf freerdp-mac.tar.xz -C o && bash outils-mac/essai.sh "$PWD/o"
