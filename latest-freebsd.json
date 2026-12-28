@@ -1,0 +1,10 @@
+{
+  "version": "3.5.1",
+  "notes": "### Sécurité\n- Mot de passe jamais visible : FreeRDP 3 est obligatoire. Avec une version plus ancienne, la connexion est refusée avec un message clair, car les autres comptes de l'ordinateur auraient pu voir le mot de passe.\n### Nouveau\n- OpenBSD : les mises à jour se cherchent et s'installent depuis l'application.",
+  "notes_en": "### Security\n- Password never visible: FreeRDP 3 is required. With an older version, the connection is refused with a clear message, because other accounts on the computer could have seen the password.\n### New\n- OpenBSD: updates are found and installed from the app.",
+  "notes_es": "### Seguridad\n- Contraseña nunca visible: se requiere FreeRDP 3. Con una versión más antigua, la conexión se rechaza con un mensaje claro, porque otras cuentas del equipo habrían podido ver la contraseña.\n### Novedad\n- OpenBSD: las actualizaciones se buscan y se instalan desde la aplicación.",
+  "pkg": {
+    "file": "3.5.1/laurzya-remote-3.5.1-freebsd-amd64.pkg",
+    "sha256": "286d19ee57147aa12d4aecb8e757c0cc8a066244fb3174ffffe5c3fb3962efa4"
+  }
+}
