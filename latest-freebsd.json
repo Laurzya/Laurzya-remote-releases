@@ -1,0 +1,10 @@
+{
+  "version": "3.5.2",
+  "notes": "### Nouveautés\n- L'éditeur affiché dans les informations de l'application est maintenant « Laurzya » partout.",
+  "notes_en": "### What’s new\n- The publisher shown in the application details is now “Laurzya” everywhere.",
+  "notes_es": "### Novedades\n- El editor que aparece en los datos de la aplicación es ahora «Laurzya» en todas partes.",
+  "pkg": {
+    "file": "3.5.2/laurzya-remote-3.5.2-freebsd-amd64.pkg",
+    "sha256": "c860341aece8d69dfbca7b3844a8cc67e3c58010ede2afc562a03f2bdb76f45f"
+  }
+}

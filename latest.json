@@ -1,0 +1,18 @@
+{
+  "version": "3.5.2",
+  "notes": "### Nouveautés\n- L'éditeur affiché dans les informations de l'application est maintenant « Laurzya » partout.",
+  "notes_en": "### What’s new\n- The publisher shown in the application details is now “Laurzya” everywhere.",
+  "notes_es": "### Novedades\n- El editor que aparece en los datos de la aplicación es ahora «Laurzya» en todas partes.",
+  "deb": {
+    "file": "3.5.2/laurzya-remote_3.5.2_amd64.deb",
+    "sha256": "73ae9d2dc9af490c7f5c83cba245100b8014387a6354b888dcbf4dd959e9a663"
+  },
+  "rpm": {
+    "file": "3.5.2/laurzya-remote-3.5.2-1.x86_64.rpm",
+    "sha256": "d8b0fe926a44e06e01ac39d1d1028846e4a95902c22e8564f6661769e5832e3d"
+  },
+  "dmg": {
+    "file": "3.5.2/laurzya-remote_3.5.2_universal.dmg",
+    "sha256": "782af5662116394b2980df73e43868aed23336c662fc4b90072e97077d697613"
+  }
+}
