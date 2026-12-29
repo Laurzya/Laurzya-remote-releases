@@ -14,5 +14,9 @@
   "dmg": {
     "file": "3.5.2/laurzya-remote_3.5.2_universal.dmg",
     "sha256": "782af5662116394b2980df73e43868aed23336c662fc4b90072e97077d697613"
+  },
+  "exe": {
+    "file": "3.5.3/laurzya-remote_3.5.3_x64-setup.exe",
+    "sha256": "9904df1632816bf509cd1d4371cf216f44944da82c568f1159511e7d48d16d38"
   }
 }
