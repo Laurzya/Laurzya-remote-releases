@@ -1,10 +1,10 @@
 {
-  "version": "3.5.2",
-  "notes": "### Nouveautés\n- L'éditeur affiché dans les informations de l'application est maintenant « Laurzya » partout.",
-  "notes_en": "### What’s new\n- The publisher shown in the application details is now “Laurzya” everywhere.",
-  "notes_es": "### Novedades\n- El editor que aparece en los datos de la aplicación es ahora «Laurzya» en todas partes.",
+  "version": "3.5.3",
+  "notes": "### Réparé\n- La fenêtre ne se fige plus et ne plante plus quand il faut beaucoup de mémoire, ni dans une machine virtuelle sans carte graphique.\n- L'application répond aussi pendant une animation.\n- « Redémarrer » rouvre bien l'application après une mise à jour (dès la prochaine).",
+  "notes_en": "### Fixed\n- The window no longer freezes or crashes when a lot of memory is needed, nor in a virtual machine without a graphics card.\n- The app also responds during an animation.\n- “Restart” really reopens the app after an update (from the next one).",
+  "notes_es": "### Corregido\n- La ventana ya no se congela ni falla cuando hace falta mucha memoria, ni en una máquina virtual sin tarjeta gráfica.\n- La aplicación también responde durante una animación.\n- «Reiniciar» vuelve a abrir la aplicación tras una actualización (a partir de la próxima).",
   "tgz": {
-    "file": "3.5.2/laurzya-remote-3.5.2.tgz",
-    "sha256": "45a4ff64224f626ce4b1d5fbf49e562acebfb9280438fa294863dfad1e7ab1ad"
+    "file": "3.5.3/laurzya-remote-3.5.3.tgz",
+    "sha256": "d8d58da73a546f2157dfceefa017d3fb7fb8013a4543494beb18852e319b5ad7"
   }
 }
